@@ -10,7 +10,7 @@ export default function Picture({ name, alt, sizes, className = '', priority = f
       alt={alt}
       className={className}
       loading={priority ? 'eager' : 'lazy'}
-      fetchPriority={priority ? 'high' : undefined}
+      fetchPriority={priority ? 'high' : 'low'}
       decoding={priority ? 'sync' : 'async'}
       {...rest}
     />

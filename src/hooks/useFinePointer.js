@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { useReducedMotion } from 'motion/react'
+import useReducedMotion from './useReducedMotion'
 
 /** True only for hover-capable mouse/trackpad users who have not asked for reduced motion (touch ignores hover effects). */
 export default function useFinePointer() {

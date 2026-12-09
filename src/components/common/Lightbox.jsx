@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react'
-import { AnimatePresence, motion, useReducedMotion } from 'motion/react'
+import { AnimatePresence, motion } from 'motion/react'
+import useReducedMotion from '../../hooks/useReducedMotion'
 import { X, ChevronLeft, ChevronRight } from 'lucide-react'
 import Picture from './Picture'
 

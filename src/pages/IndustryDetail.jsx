@@ -6,6 +6,7 @@ import Button from '../components/common/Button'
 import Picture from '../components/common/Picture'
 import NotFound from './NotFound'
 import { industries, industryNotes } from '../data/industries'
+import { industryDescription } from '../data/seoMeta'
 
 export default function IndustryDetail() {
   const { slug } = useParams()
@@ -14,7 +15,7 @@ export default function IndustryDetail() {
   const notes = industryNotes[ind.slug]
   return (
     <>
-      <Seo title={ind.name} path={`/industries/${ind.slug}/`} description={`${ind.name} – one of the industries served by JB Brothers.`} />
+      <Seo title={ind.name} path={`/industries/${ind.slug}/`} description={industryDescription(ind)} />
       <PageHeader title={ind.name} eyebrow="Industries" crumbs={[{ label: 'Industries', to: '/industries/' }, { label: ind.name }]} />
       <section className="section-y"><Container className="grid lg:grid-cols-12 gap-12">
         <div className="lg:col-span-7">

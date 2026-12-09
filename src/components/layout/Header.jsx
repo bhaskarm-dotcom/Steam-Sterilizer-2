@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
-import { AnimatePresence, motion, useReducedMotion } from 'motion/react'
+import { AnimatePresence, motion } from 'motion/react'
+import useReducedMotion from '../../hooks/useReducedMotion'
 import { ChevronDown, Menu, Phone, Mail } from 'lucide-react'
 import { mainNav } from '../../data/navigation'
 import { company } from '../../data/siteContent'

@@ -1,5 +1,6 @@
 import { useRef } from 'react'
-import { motion, useReducedMotion, useScroll, useTransform } from 'motion/react'
+import { motion, useScroll, useTransform } from 'motion/react'
+import useReducedMotion from '../../hooks/useReducedMotion'
 
 function Word({ w, progress, range }) {
   const opacity = useTransform(progress, range, [0.2, 1])

@@ -20,7 +20,7 @@ export default function Clients() {
   const goTo = (n) => { setPage(n); tableRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' }) }
   return (
     <>
-      <Seo title="Our Clients" path="/our-clients/" description="A list of some of the valued clients of JB Brothers." />
+      <Seo title="Our Clients" path="/our-clients/" description="Some of the valued clients of JB Brothers: spice and food companies and 105 textile mills across India, with their cities." />
       <PageHeader title="Our Clients" eyebrow="Trusted by" crumbs={[{ label: 'Our Clients' }]} />
       <section className="section-y bg-mist"><Container>
         <ul className="grid grid-cols-2 xs:grid-cols-3 md:grid-cols-5 gap-px bg-line border border-line">

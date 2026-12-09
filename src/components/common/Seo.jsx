@@ -13,10 +13,9 @@ function upsert(selector, create, attrs) {
  * Per-route head management. Updates the tags that scripts/prerender-meta.mjs already stamped into the static HTML,
  * so there are never duplicates. Canonical URLs keep the live site's trailing-slash convention.
  */
-export default function Seo({ title, description, path = '/', image = '/images/2018_01_eto-1400.webp', jsonLd, noindex = false }) {
+export default function Seo({ title, description, path = '/', image = '/images/2018_01_eto-1400.webp', noindex = false }) {
   const url = `${SITE_URL}${path}`
   const fullTitle = title ? `${title} | JB Brothers` : DEFAULT_TITLE
-  const ld = jsonLd ? JSON.stringify(jsonLd) : ''
   useEffect(() => {
     document.title = fullTitle
     if (description) upsert('meta[name="description"]', 'meta', { name: 'description', content: description })
@@ -28,9 +27,6 @@ export default function Seo({ title, description, path = '/', image = '/images/2
     let robots = document.head.querySelector('meta[name="robots"]')
     if (noindex) upsert('meta[name="robots"]', 'meta', { name: 'robots', content: 'noindex' })
     else robots?.remove()
-    const s = document.createElement('script')
-    if (ld) { s.type = 'application/ld+json'; s.dataset.seo = ''; s.textContent = ld; document.head.appendChild(s) }
-    return () => { s.remove() }
-  }, [fullTitle, description, url, image, ld, noindex])
+  }, [fullTitle, description, url, image, noindex])
   return null
 }

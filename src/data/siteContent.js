@@ -110,5 +110,5 @@ export const pages = {
 
 // SEO descriptions are written for the redesign from the verbatim copy above (no new claims).
 export const seo = {
-  home: 'JB Brothers, Ahmedabad, Gujarat: food processing machinery including batch, continuous, semi-continuous and retort steam sterilizers, ETO sterilizers, MBR fumigation machines, blenders and dryers.',
+  home: 'JB Brothers, Ahmedabad: food processing machinery including steam sterilizers, ETO sterilizers, MBR fumigation machines, blenders and dryers.',
 }

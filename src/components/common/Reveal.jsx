@@ -1,4 +1,5 @@
-import { motion, useReducedMotion } from 'motion/react'
+import { motion } from 'motion/react'
+import useReducedMotion from '../../hooks/useReducedMotion'
 
 /** Scroll-reveal using transform + opacity only. Disabled under prefers-reduced-motion. */
 export default function Reveal({ children, delay = 0, y = 24, as = 'div', className = '', once = true, ...rest }) {

@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { AnimatePresence, motion, useReducedMotion } from 'motion/react'
+import { AnimatePresence, motion } from 'motion/react'
+import useReducedMotion from '../../hooks/useReducedMotion'
 import { ChevronRight } from 'lucide-react'
 import { productGroups, products } from '../../data/products'
 import Picture from '../common/Picture'

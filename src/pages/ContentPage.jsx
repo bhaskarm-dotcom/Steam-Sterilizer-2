@@ -11,7 +11,7 @@ const map = { vision: 'vision', mission: 'mission', 'mds-desk': 'mdsDesk', 'r-d'
 export default function ContentPage({ slug }) {
   const c = pages[map[slug]]
   const first = c.body?.[0] || c.blocks?.[0]?.text || ''
-  const desc = c.comingSoon ? `${c.title} – JB Brothers. Details coming soon.` : first.replace(/[“”]/g, '').slice(0, 155).trim() + '…'
+  const desc = c.comingSoon ? `${c.title} – JB Brothers, food processing machinery, Ahmedabad. Details coming soon.` : first.replace(/[“”]/g, '').slice(0, 155).trim() + '…'
   return (
     <>
       <Seo title={c.title} path={`/${slug}/`} description={desc} />

@@ -1,4 +1,5 @@
-import { motion, useReducedMotion } from 'motion/react'
+import { motion } from 'motion/react'
+import useReducedMotion from '../../hooks/useReducedMotion'
 
 /** Blur-in text (React Bits style): each word fades from blur to sharp, staggered. */
 export default function BlurText({ text, as: Tag = 'p', delay = 0, stagger = 0.025, animateOnMount = false, className = '' }) {

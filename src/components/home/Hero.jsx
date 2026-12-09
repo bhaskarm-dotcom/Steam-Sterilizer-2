@@ -1,11 +1,11 @@
 import { useRef } from 'react'
 import { Link } from 'react-router-dom'
-import { motion, useReducedMotion } from 'motion/react'
+import { motion } from 'motion/react'
+import useReducedMotion from '../../hooks/useReducedMotion'
 import { ArrowRight } from 'lucide-react'
 import Button from '../common/Button'
 import Picture from '../common/Picture'
 import useParallax from '../../hooks/useParallax'
-import SplitText from '../common/SplitText'
 import Magnet from '../common/Magnet'
 import Tilt from '../common/Tilt'
 import { company, featuredHome } from '../../data/siteContent'
@@ -22,20 +22,23 @@ export default function Hero() {
         style={{ backgroundImage: 'linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px)', backgroundSize: '56px 56px' }} />
       <div className="container-x relative grid md:grid-cols-12 gap-10 md:gap-8 items-center pt-12 pb-16 md:pt-20 md:pb-24">
         <div className="md:col-span-6 lg:col-span-6">
-          <motion.p className="eyebrow shiny" initial={reduce ? false : { opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={t(0)}>
-            JB Brothers · Ahmedabad, India
-          </motion.p>
+          <p className="eyebrow shiny hero-fade">JB Brothers · Ahmedabad, India</p>
           <h1 id="hero-title" className="h-display mt-5 !text-white">
-            <SplitText text={company.heroHeading} animateOnMount delay={0.05} stagger={0.09} />
+            {company.heroHeading.split(' ').map((w, i, a) => (
+              <span key={w}>
+                <span className="inline-block overflow-hidden align-bottom pb-[0.14em] -mb-[0.14em]"><span className="inline-block hero-rise" style={{ animationDelay: `${0.05 + i * 0.09}s` }}>{w}</span></span>
+                {i < a.length - 1 && ' '}
+              </span>
+            ))}
           </h1>
           <p className="mt-6 text-lg text-[#d8d8d8] max-w-xl">Steam sterilizers, ETO sterilizers, MBR fumigation machines, blenders, dryers and more, supplied to Indian and overseas markets as per international standards of performance, quality and reliability.</p>
-          <motion.div className="mt-9 flex flex-wrap gap-3" initial={reduce ? false : { opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={t(0.65)}>
+          <div className="mt-9 flex flex-wrap gap-3 hero-fade" style={{ animationDelay: '0.35s' }}>
             <Magnet><Button to="/products/">Explore Products <ArrowRight size={16} aria-hidden="true" /></Button></Magnet>
             <Magnet><Button to="/contact/" variant="outline">Contact Us</Button></Magnet>
-          </motion.div>
+          </div>
         </div>
         <div className="md:col-span-6 relative">
-          <motion.div initial={reduce ? false : { opacity: 0, x: 40, scale: 0.98 }} animate={{ opacity: 1, x: 0, scale: 1 }} transition={t(0.25)}>
+          <motion.div initial={reduce ? false : { x: 40, scale: 0.98 }} animate={{ x: 0, scale: 1 }} transition={t(0.25)}>
             <Tilt><div ref={imgRef} className="relative">
               <div className="absolute -bottom-4 -right-4 w-2/3 h-2/3 bg-amber" aria-hidden="true" />
               <div className="relative bg-[#ecebe8] p-2">

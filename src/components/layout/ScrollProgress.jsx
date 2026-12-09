@@ -1,4 +1,5 @@
-import { motion, useScroll, useSpring, useReducedMotion } from 'motion/react'
+import { motion, useScroll, useSpring } from 'motion/react'
+import useReducedMotion from '../../hooks/useReducedMotion'
 
 /** Scroll-linked reading progress along the header's lower edge (spring-smoothed). */
 export default function ScrollProgress() {

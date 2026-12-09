@@ -10,7 +10,8 @@ import ProductSpecifications from '../components/products/ProductSpecifications'
 import RelatedProducts from '../components/products/RelatedProducts'
 import { partition, parseLine } from '../utils/specs'
 import { productGroups } from '../data/products'
-import { company, SITE_URL } from '../data/siteContent'
+import { company } from '../data/siteContent'
+import { productDescription } from '../data/seoMeta'
 
 const H3 = ({ children, id }) => (<h2 id={id} className="font-display font-bold text-xl md:text-2xl text-ink mb-5 flex items-center gap-3"><span className="w-1.5 h-6 bg-amber" aria-hidden="true" />{children}</h2>)
 
@@ -18,15 +19,11 @@ export default function ProductDetails({ product: p }) {
   const { specs, features, ordered } = partition(p.items, p.ordered)
   const notes = (p.notes || []).map(parseLine)
   const group = productGroups.find((g) => g.id === p.group)
-  const desc = p.summary ? `${p.name}: ${p.summary}` : `${p.name} by JB Brothers, Ahmedabad.`
-  const ld = !p.comingSoon && {
-    '@context': 'https://schema.org', '@type': 'Product', name: p.name, brand: { '@type': 'Brand', name: 'JB Brothers' },
-    description: p.summary || undefined, image: p.images[0] ? `${SITE_URL}/images/${p.images[0]}-800.webp` : undefined, url: `${SITE_URL}/${p.slug}/`,
-  }
+  const desc = productDescription(p)
   const enquiry = `/contact/?product=${encodeURIComponent(p.name)}`
   return (
     <>
-      <Seo title={p.name} description={desc} path={`/${p.slug}/`} image={p.images[0] ? `/images/${p.images[0]}-800.webp` : undefined} jsonLd={ld || undefined} />
+      <Seo title={p.name} description={desc} path={`/${p.slug}/`} image={p.images[0] ? `/images/${p.images[0]}-800.webp` : undefined} />
       <PageHeader title={p.name} eyebrow={group?.label} crumbs={[{ label: 'Products', to: '/products/' }, { label: p.name }]} />
 
       <section aria-label="Product overview" className="section-y">
