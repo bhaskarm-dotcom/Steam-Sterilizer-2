@@ -1,0 +1,753 @@
+{
+ "2018_01_batch-steam-sterilizer-1": {
+  "w": 1171,
+  "h": 914,
+  "widths": [
+   400,
+   800,
+   1171
+  ],
+  "alpha": true
+ },
+ "2018_01_batch-steam-sterilizer-2": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   400,
+   500
+  ],
+  "alpha": false
+ },
+ "2018_01_batch-steam-sterilizer-plan": {
+  "w": 1400,
+  "h": 661,
+  "widths": [
+   400,
+   800,
+   1400
+  ],
+  "alpha": true
+ },
+ "2018_01_batch-steam-sterilizer-plan2": {
+  "w": 1196,
+  "h": 676,
+  "widths": [
+   400,
+   800,
+   1196
+  ],
+  "alpha": true
+ },
+ "2018_01_batch-steam-sterilizer": {
+  "w": 849,
+  "h": 725,
+  "widths": [
+   400,
+   800,
+   849
+  ],
+  "alpha": false
+ },
+ "2018_01_cone-mixture": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   400,
+   500
+  ],
+  "alpha": false
+ },
+ "2018_01_continuous-steam-sterilizer": {
+  "w": 1400,
+  "h": 939,
+  "widths": [
+   400,
+   800,
+   1400
+  ],
+  "alpha": false
+ },
+ "2018_01_eto": {
+  "w": 1400,
+  "h": 582,
+  "widths": [
+   400,
+   800,
+   1400
+  ],
+  "alpha": false
+ },
+ "2018_01_semi-continuous-steam-sterilizer-1": {
+  "w": 981,
+  "h": 1009,
+  "widths": [
+   400,
+   800,
+   981
+  ],
+  "alpha": true
+ },
+ "2018_01_semi-continuous-steam-sterilizer": {
+  "w": 1194,
+  "h": 1729,
+  "widths": [
+   400,
+   800,
+   1194
+  ],
+  "alpha": false
+ },
+ "2018_01_steam-sterilizer-1": {
+  "w": 773,
+  "h": 831,
+  "widths": [
+   400,
+   773
+  ],
+  "alpha": false
+ },
+ "2018_01_steam-sterilizer": {
+  "w": 1373,
+  "h": 989,
+  "widths": [
+   400,
+   800,
+   1373
+  ],
+  "alpha": false
+ },
+ "2018_01_sterilizer-flow-diagram": {
+  "w": 981,
+  "h": 2102,
+  "widths": [
+   400,
+   800,
+   981
+  ],
+  "alpha": false
+ },
+ "2018_01_vaccum-kettle-1": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   400,
+   500
+  ],
+  "alpha": false
+ },
+ "2018_02_13": {
+  "w": 1400,
+  "h": 438,
+  "widths": [
+   400,
+   800,
+   1400
+  ],
+  "alpha": false
+ },
+ "2018_02_19": {
+  "w": 1400,
+  "h": 438,
+  "widths": [
+   400,
+   800,
+   1400
+  ],
+  "alpha": false
+ },
+ "2018_02_7": {
+  "w": 1400,
+  "h": 438,
+  "widths": [
+   400,
+   800,
+   1400
+  ],
+  "alpha": false
+ },
+ "2018_02_769a5317-photo": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   400,
+   500
+  ],
+  "alpha": false
+ },
+ "2018_02_ashima": {
+  "w": 192,
+  "h": 112,
+  "widths": [
+   192
+  ],
+  "alpha": false
+ },
+ "2018_02_hindoostan": {
+  "w": 195,
+  "h": 141,
+  "widths": [
+   195
+  ],
+  "alpha": false
+ },
+ "2018_02_untitled-1": {
+  "w": 800,
+  "h": 1075,
+  "widths": [
+   400,
+   800
+  ],
+  "alpha": false
+ },
+ "2018_02_arvindlogo-1": {
+  "w": 400,
+  "h": 229,
+  "widths": [
+   400
+  ],
+  "alpha": false
+ },
+ "2018_02_arvindlogo": {
+  "w": 253,
+  "h": 106,
+  "widths": [
+   253
+  ],
+  "alpha": true
+ },
+ "2018_02_ashok": {
+  "w": 400,
+  "h": 229,
+  "widths": [
+   400
+  ],
+  "alpha": false
+ },
+ "2018_02_ashoka": {
+  "w": 190,
+  "h": 120,
+  "widths": [
+   190
+  ],
+  "alpha": false
+ },
+ "2018_02_batch-steam-sterilizer-2": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   400,
+   500
+  ],
+  "alpha": false
+ },
+ "2018_02_batch-steam-sterilizer-3": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   400,
+   500
+  ],
+  "alpha": false
+ },
+ "2018_02_batch-steam-sterilizer-plan": {
+  "w": 1400,
+  "h": 661,
+  "widths": [
+   400,
+   800,
+   1400
+  ],
+  "alpha": true
+ },
+ "2018_02_batch-steam-sterilizer": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   400,
+   500
+  ],
+  "alpha": false
+ },
+ "2018_02_batch-steam-sterilizer1": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   400,
+   500
+  ],
+  "alpha": false
+ },
+ "2018_02_bombay_dying": {
+  "w": 400,
+  "h": 229,
+  "widths": [
+   400
+  ],
+  "alpha": false
+ },
+ "2018_02_bottle_pouch": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   400,
+   500
+  ],
+  "alpha": false
+ },
+ "2018_02_chatni-cooking": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   400,
+   500
+  ],
+  "alpha": false
+ },
+ "2018_02_chemical": {
+  "w": 64,
+  "h": 64,
+  "widths": [
+   64
+  ],
+  "alpha": true
+ },
+ "2018_02_cold_room": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   400,
+   500
+  ],
+  "alpha": false
+ },
+ "2018_02_cone-mixture": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   400,
+   500
+  ],
+  "alpha": false
+ },
+ "2018_02_cont.fruit-vegetable-washer-1": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   400,
+   500
+  ],
+  "alpha": false
+ },
+ "2018_02_cont.fruit-vegetable-washer": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   400,
+   500
+  ],
+  "alpha": false
+ },
+ "2018_02_continuous-steam-sterilizer-2": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   400,
+   500
+  ],
+  "alpha": false
+ },
+ "2018_02_continuous-steam-sterilizer-3": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   400,
+   500
+  ],
+  "alpha": false
+ },
+ "2018_02_continuous-steam-sterilizer-333": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   400,
+   500
+  ],
+  "alpha": false
+ },
+ "2018_02_continuous-steam-sterilizer-4": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   400,
+   500
+  ],
+  "alpha": false
+ },
+ "2018_02_continuous-steam-sterilizer": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   400,
+   500
+  ],
+  "alpha": false
+ },
+ "2018_02_conveyor-dryer": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   400,
+   500
+  ],
+  "alpha": false
+ },
+ "2018_02_eto": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   400,
+   500
+  ],
+  "alpha": false
+ },
+ "2018_02_fabrication": {
+  "w": 64,
+  "h": 64,
+  "widths": [
+   64
+  ],
+  "alpha": true
+ },
+ "2018_02_food_icon": {
+  "w": 65,
+  "h": 65,
+  "widths": [
+   65
+  ],
+  "alpha": false
+ },
+ "2018_02_food_industry": {
+  "w": 1400,
+  "h": 933,
+  "widths": [
+   400,
+   800,
+   1400
+  ],
+  "alpha": false
+ },
+ "2018_02_material_converyours_packag": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   400,
+   500
+  ],
+  "alpha": false
+ },
+ "2018_02_mbr": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   400,
+   500
+  ],
+  "alpha": false
+ },
+ "2018_02_pineaple-skin-remover": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   400,
+   500
+  ],
+  "alpha": false
+ },
+ "2018_02_ribbon-paddle-blender": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   400,
+   500
+  ],
+  "alpha": false
+ },
+ "2018_02_rotary-dryer": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   400,
+   500
+  ],
+  "alpha": false
+ },
+ "2018_02_s.s_configural_pump": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   400,
+   500
+  ],
+  "alpha": false
+ },
+ "2018_02_s.s_liquid_mixing": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   400,
+   500
+  ],
+  "alpha": false
+ },
+ "2018_02_salad": {
+  "w": 64,
+  "h": 64,
+  "widths": [
+   64
+  ],
+  "alpha": true
+ },
+ "2018_02_semi-continuous-steam-sterilizer-1": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   400,
+   500
+  ],
+  "alpha": false
+ },
+ "2018_02_semi-continuous-steam-sterilizer": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   400,
+   500
+  ],
+  "alpha": false
+ },
+ "2018_02_steam-sterilizer-1": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   400,
+   500
+  ],
+  "alpha": false
+ },
+ "2018_02_steam-sterilizer": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   400,
+   500
+  ],
+  "alpha": false
+ },
+ "2018_02_sterilizer-flow-diagram-1": {
+  "w": 981,
+  "h": 2102,
+  "widths": [
+   400,
+   800,
+   981
+  ],
+  "alpha": false
+ },
+ "2018_02_sterilizer-flow-diagram-2": {
+  "w": 700,
+  "h": 700,
+  "widths": [
+   400,
+   700
+  ],
+  "alpha": false
+ },
+ "2018_02_sterilizer-flow-diagram-3": {
+  "w": 500,
+  "h": 900,
+  "widths": [
+   400,
+   500
+  ],
+  "alpha": false
+ },
+ "2018_02_sterilizer-flow-diagram": {
+  "w": 981,
+  "h": 2102,
+  "widths": [
+   400,
+   800,
+   981
+  ],
+  "alpha": false
+ },
+ "2018_02_textile": {
+  "w": 64,
+  "h": 64,
+  "widths": [
+   64
+  ],
+  "alpha": true
+ },
+ "2018_02_vaccum-dryer-1": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   400,
+   500
+  ],
+  "alpha": false
+ },
+ "2018_02_vaccum-dryer": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   400,
+   500
+  ],
+  "alpha": false
+ },
+ "2018_02_vaccum-kettle": {
+  "w": 500,
+  "h": 500,
+  "widths": [
+   400,
+   500
+  ],
+  "alpha": false
+ },
+ "2020_06_ramdev-logo": {
+  "w": 200,
+  "h": 112,
+  "widths": [
+   200
+  ],
+  "alpha": true
+ },
+ "2020_06_satnam-industries-logo-square": {
+  "w": 126,
+  "h": 150,
+  "widths": [
+   126
+  ],
+  "alpha": true
+ },
+ "2020_06_bhagwatilogo_loading-1_165e38bc231938d45610a210c03fe8c3": {
+  "w": 934,
+  "h": 305,
+  "widths": [
+   400,
+   800,
+   934
+  ],
+  "alpha": true
+ },
+ "2020_06_daniorganicsnewlogo": {
+  "w": 750,
+  "h": 162,
+  "widths": [
+   400,
+   750
+  ],
+  "alpha": true
+ },
+ "2020_06_geo-fresh-organic-gujarat-india": {
+  "w": 333,
+  "h": 250,
+  "widths": [
+   333
+  ],
+  "alpha": false
+ },
+ "2020_06_itc-spices": {
+  "w": 387,
+  "h": 125,
+  "widths": [
+   387
+  ],
+  "alpha": false
+ },
+ "2020_06_jayanti": {
+  "w": 174,
+  "h": 102,
+  "widths": [
+   174
+  ],
+  "alpha": true
+ },
+ "2020_06_kitchen-xpress": {
+  "w": 258,
+  "h": 220,
+  "widths": [
+   258
+  ],
+  "alpha": true
+ },
+ "2020_06_parasspices-logo": {
+  "w": 150,
+  "h": 125,
+  "widths": [
+   150
+  ],
+  "alpha": true
+ },
+ "2020_06_plant-lipids": {
+  "w": 200,
+  "h": 200,
+  "widths": [
+   200
+  ],
+  "alpha": false
+ },
+ "2020_06_rc-enterprise": {
+  "w": 242,
+  "h": 125,
+  "widths": [
+   242
+  ],
+  "alpha": true
+ },
+ "2020_06_satvam-gujarat-ahmedabad": {
+  "w": 200,
+  "h": 150,
+  "widths": [
+   200
+  ],
+  "alpha": false
+ },
+ "2020_06_spiceboard": {
+  "w": 500,
+  "h": 150,
+  "widths": [
+   400,
+   500
+  ],
+  "alpha": false
+ },
+ "2020_06_suruchi-logo": {
+  "w": 188,
+  "h": 125,
+  "widths": [
+   188
+  ],
+  "alpha": true
+ },
+ "2020_06_synthite": {
+  "w": 154,
+  "h": 125,
+  "widths": [
+   154
+  ],
+  "alpha": false
+ },
+ "placeholder-logo": {
+  "w": 1400,
+  "h": 1050,
+  "widths": [
+   400,
+   800,
+   1400
+  ],
+  "alpha": false
+ }
+}

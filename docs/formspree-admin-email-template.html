@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New website enquiry – JB Brothers</title>
+</head>
+<body style="margin:0;padding:0;background:#f2f2f2;">
+<!-- Placeholders use {{double_braces}} with the field names the website sends:
+     form, name, company, email, phone, fax, address, product, message, page, received.
+     Check Formspree's template editor for the exact placeholder syntax your plan supports and adjust if it differs. -->
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f2f2f2;">
+  <tr><td align="center" style="padding:24px 12px;">
+    <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:100%;max-width:600px;background:#ffffff;font-family:Helvetica,Arial,sans-serif;color:#333333;">
+      <!-- Header -->
+      <tr><td style="background:#222222;padding:22px 28px;">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
+          <td align="left"><img src="https://www.steamsterilizer.in/wp-content/uploads/2018/01/logo_white-1.png" width="170" alt="JB Brothers" style="display:block;border:0;height:auto;"></td>
+          <td align="right" style="font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#edb820;font-weight:bold;">{{form}}</td>
+        </tr></table>
+      </td></tr>
+      <tr><td style="background:#edb820;height:5px;line-height:5px;font-size:0;">&nbsp;</td></tr>
+
+      <!-- Title -->
+      <tr><td style="padding:32px 28px 8px;">
+        <p style="margin:0 0 8px;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#8d8e92;font-weight:bold;">New message from your website</p>
+        <h1 style="margin:0;font-size:26px;line-height:1.25;color:#222222;">{{name}} sent a message</h1>
+        <p style="margin:10px 0 0;font-size:14px;color:#555555;">Received {{received}}</p>
+      </td></tr>
+
+      <!-- Product highlight -->
+      <tr><td style="padding:20px 28px 0;">
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f5f5f5;border-left:4px solid #edb820;">
+          <tr><td style="padding:14px 18px;">
+            <div style="font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#8d8e92;font-weight:bold;">Product of interest</div>
+            <div style="margin-top:4px;font-size:18px;font-weight:bold;color:#222222;">{{product}}</div>
+          </td></tr>
+        </table>
+      </td></tr>
+
+      <!-- Message -->
+      <tr><td style="padding:24px 28px 0;">
+        <div style="font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#8d8e92;font-weight:bold;margin-bottom:8px;">Message</div>
+        <div style="font-size:16px;line-height:1.6;color:#222222;border:1px solid #e5e5e5;padding:16px 18px;white-space:pre-wrap;">{{message}}</div>
+      </td></tr>
+
+      <!-- Contact details -->
+      <tr><td style="padding:28px 28px 0;">
+        <div style="font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#8d8e92;font-weight:bold;padding-bottom:8px;border-bottom:2px solid #222222;">Contact details</div>
+        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="font-size:15px;">
+          <tr><td width="120" style="padding:12px 0;border-bottom:1px solid #e5e5e5;color:#8d8e92;">Name</td><td style="padding:12px 0;border-bottom:1px solid #e5e5e5;color:#222222;font-weight:bold;">{{name}}</td></tr>
+          <tr><td style="padding:12px 0;border-bottom:1px solid #e5e5e5;color:#8d8e92;">Company</td><td style="padding:12px 0;border-bottom:1px solid #e5e5e5;color:#222222;">{{company}}</td></tr>
+          <tr><td style="padding:12px 0;border-bottom:1px solid #e5e5e5;color:#8d8e92;">Email</td><td style="padding:12px 0;border-bottom:1px solid #e5e5e5;"><a href="mailto:{{email}}" style="color:#222222;font-weight:bold;">{{email}}</a></td></tr>
+          <tr><td style="padding:12px 0;border-bottom:1px solid #e5e5e5;color:#8d8e92;">Phone</td><td style="padding:12px 0;border-bottom:1px solid #e5e5e5;color:#222222;">{{phone}}</td></tr>
+          <tr><td style="padding:12px 0;border-bottom:1px solid #e5e5e5;color:#8d8e92;">Fax</td><td style="padding:12px 0;border-bottom:1px solid #e5e5e5;color:#222222;">{{fax}}</td></tr>
+          <tr><td style="padding:12px 0;border-bottom:1px solid #e5e5e5;color:#8d8e92;">Address</td><td style="padding:12px 0;border-bottom:1px solid #e5e5e5;color:#222222;">{{address}}</td></tr>
+        </table>
+      </td></tr>
+
+      <!-- Reply button -->
+      <tr><td align="left" style="padding:28px 28px 8px;">
+        <a href="mailto:{{email}}?subject=Re:%20Your%20enquiry%20to%20JB%20Brothers" style="display:inline-block;background:#edb820;color:#222222;font-weight:bold;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;padding:15px 28px;">Reply to {{name}}</a>
+      </td></tr>
+
+      <!-- Footer -->
+      <tr><td style="padding:28px;">
+        <div style="border-top:1px solid #e5e5e5;padding-top:16px;font-size:12px;line-height:1.6;color:#8d8e92;">
+          Sent from <a href="{{page}}" style="color:#555555;">{{page}}</a><br>
+          JB Brothers &middot; 432-B, Opp. Sharda Estate, Nr. Anil Starch, Anil Road, Ahmedabad &ndash; 380 025, Gujarat, India
+        </div>
+      </td></tr>
+    </table>
+  </td></tr>
+</table>
+</body>
+</html>

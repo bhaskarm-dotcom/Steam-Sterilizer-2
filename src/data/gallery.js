@@ -1,0 +1,22 @@
+// The 19 photographs in the live homepage gallery (WP media IDs 2847–2865), in live order. Captions derive from the original file names.
+export const gallery = [
+  ['2018_02_769a5317-photo', 'Semi continuous steam sterilizer system', 'semi-continues-steam-sterllizer'],
+  ['2018_02_batch-steam-sterilizer', 'Batch steam sterilizer', 'batch-steam-sterilizer-2'],
+  ['2018_02_continuous-steam-sterilizer-3', 'Continuous steam sterilizer autoclave', 'continuous-steam-sterilizer-with-dryer'],
+  ['2018_02_batch-steam-sterilizer1', 'Batch steam sterilizer', 'batch-steam-sterilizer-2'],
+  ['2018_02_batch-steam-sterilizer-2', 'Batch steam sterilizer', 'batch-steam-sterilizer-2'],
+  ['2018_02_batch-steam-sterilizer-3', 'Batch steam sterilizer', 'batch-steam-sterilizer-2'],
+  ['2018_02_cone-mixture', 'Cone mixture', 'cone-mixuture'],
+  ['2018_02_continuous-steam-sterilizer-4', 'Continuous steam sterilizer', 'continuous-steam-sterilizer-with-dryer'],
+  ['2018_02_continuous-steam-sterilizer-333', 'Continuous steam sterilizer', 'continuous-steam-sterilizer-with-dryer'],
+  ['2018_02_conveyor-dryer', 'Continuous conveyor dryer', 'continuous-conveyor-dryer'],
+  ['2018_02_eto', 'ETO sterilizer', 'eto-sterilizer'],
+  ['2018_02_ribbon-paddle-blender', 'Mass ribbon paddle blender', 'mass-ribben-paddle-blender'],
+  ['2018_02_rotary-dryer', 'Continuous rotary dryer', 'continues-rotary-dryer'],
+  ['2018_02_semi-continuous-steam-sterilizer', 'Semi continuous steam sterilizer', 'semi-continues-steam-sterllizer'],
+  ['2018_02_semi-continuous-steam-sterilizer-1', 'Semi continuous steam sterilizer', 'semi-continues-steam-sterllizer'],
+  ['2018_02_steam-sterilizer', 'Retort steam sterilizer', 'retort-steam-sterilizer'],
+  ['2018_02_vaccum-kettle', 'Vacuum kettle', null],
+  ['2018_02_vaccum-dryer', 'Vacuum dryer', 'vacuum-dryer'],
+  ['2018_02_steam-sterilizer-1', 'Retort steam sterilizer', 'retort-steam-sterilizer'],
+].map(([image, caption, product]) => ({ image, caption, product, alt: `JB Brothers ${caption.toLowerCase()}` }))
