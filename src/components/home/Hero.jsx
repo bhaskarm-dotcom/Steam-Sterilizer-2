@@ -42,7 +42,7 @@ export default function Hero() {
                   sizes="(min-width:1024px) 50vw, 100vw" className="w-full aspect-[16/11] object-cover" />
               </div>
               <div className="hidden sm:block absolute -left-6 -bottom-8 w-2/5 bg-white p-2 shadow-2xl">
-                <Picture name="2018_01_batch-steam-sterilizer-1" alt="Batch steam sterilizer with PLC control console" sizes="22vw" className="w-full aspect-[4/3] object-contain" />
+                <Picture eager name="2018_01_batch-steam-sterilizer-1" alt="Batch steam sterilizer with PLC control console" sizes="22vw" className="w-full aspect-[4/3] object-contain" />
               </div>
             </div>
           </motion.div>
@@ -57,7 +57,7 @@ export default function Hero() {
                 <Link to={`/${f.slug}/`} className="group relative flex items-center gap-4 py-5">
                   <span className="absolute left-0 right-0 bottom-0 h-[3px] bg-amber origin-left scale-x-0 group-hover:scale-x-100 group-focus-visible:scale-x-100 transition-transform duration-500 ease-out" aria-hidden="true" />
                   <span className="font-display font-extrabold text-3xl text-amber tabular-nums">{f.no}</span>
-                  <span className="bg-[#ecebe8] size-14 shrink-0 p-1 overflow-hidden"><Picture name={p.images[0]} alt="" sizes="56px" className="w-full h-full object-contain mix-blend-multiply transition-transform duration-500 group-hover:scale-110" /></span>
+                  <span className="bg-[#ecebe8] size-14 shrink-0 p-1 overflow-hidden"><Picture eager name={p.images[0]} alt="" sizes="56px" className="w-full h-full object-contain mix-blend-multiply transition-transform duration-500 group-hover:scale-110" /></span>
                   <span className="font-display font-semibold text-sm leading-snug transition-colors group-hover:text-amber">{f.caption}</span>
                   <ArrowRight size={16} className="ml-auto shrink-0 text-amber transition-transform group-hover:translate-x-1" aria-hidden="true" />
                 </Link>
